@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "minClient": 1,
-  "updated": "2026-11-23",
+  "updated": "2026-12-17",
   "languages": [
     "it",
     "en"
@@ -395,7 +395,7 @@
           "appId": 1660780052,
           "bundleId": "com.ivproductions.blindquestthree",
           "price": {
-            "EUR": 6.99
+            "EUR": 3.49
           }
         }
       },
@@ -431,7 +431,7 @@
           "appId": 6449684206,
           "bundleId": "com.ivproductions.hellhunter2",
           "price": {
-            "EUR": 6.99
+            "EUR": 3.49
           }
         }
       },
@@ -467,7 +467,7 @@
           "appId": 1662383507,
           "bundleId": "com.ivproductions.blindquesttwo",
           "price": {
-            "EUR": 5.99
+            "EUR": 2.99
           }
         }
       },
@@ -499,7 +499,7 @@
           "appId": 1562455548,
           "bundleId": "com.TriBit.AWDEng",
           "price": {
-            "EUR": 14.99
+            "EUR": 7.49
           }
         }
       },
@@ -535,7 +535,7 @@
           "appId": 1506739998,
           "bundleId": "com.AssociazioneAudiogames.ETheDemon",
           "price": {
-            "EUR": 6.99
+            "EUR": 3.49
           }
         }
       },
@@ -571,7 +571,7 @@
           "appId": 1501491798,
           "bundleId": "com.ivproductions.blindquest",
           "price": {
-            "EUR": 3.99
+            "EUR": 1.99
           }
         }
       },
@@ -600,7 +600,7 @@
           "appId": 1586126342,
           "bundleId": "com.ivproductions.hellhunter",
           "price": {
-            "EUR": 5.99
+            "EUR": 2.99
           }
         },
         "steam": {
@@ -629,7 +629,7 @@
           "appId": 1035511900,
           "bundleId": "com.IVProductions.AudioRallyRacingEN",
           "price": {
-            "EUR": 2.99
+            "EUR": 1.49
           }
         }
       }
